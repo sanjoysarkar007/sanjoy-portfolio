@@ -5,7 +5,7 @@ A responsive static professional portfolio built with HTML, CSS and JavaScript.
 ## Before publishing
 
 1. Replace the initials placeholder with a professional portrait.
-2. Add LinkedIn and GitHub URLs.
+2. ~~Add LinkedIn and GitHub URLs.~~ Done — added to the contact card.
 3. Verify all dates, role titles and project descriptions.
 4. Replace the bundled CV whenever the CV is updated.
 5. Add quantified results only where they can be supported.
